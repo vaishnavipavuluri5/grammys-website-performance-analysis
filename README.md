@@ -13,8 +13,20 @@ Context: I completed this project as part of the Global Career Accelerator's Cod
 
 * Pandas: Data manipulation, filtering, aggregation, and integration
 
-Plotly Express: Interactive data visualization
+* Plotly Express: Interactive data visualization
 
-Jupyter Notebook: Exploratory data analysis and documentation
+* Jupyter Notebook: Exploratory data analysis and documentation
 
+## Data Analysis and Methodology
 
+* Imported CSV datasets containing website traffic, engagement, age demographics, and device usage data.
+
+* Transformed, filtered, merged, and concatenated datasets using Pandas.
+
+* Calculated key performance indicators (KPIs), including pages per session, bounce rate, and average session duration.
+
+* Created interactive visualizations to identify traffic trends and compare website performance.
+
+* Conducted competitive benchmarking against the American Music Awards website.
+
+* Translated analytical findings into business recommendations.
